@@ -427,3 +427,4 @@ The view is dropped at the end of the script after its output has been returned.
 This project demonstrates a normalized, relational design for a small rental portfolio. Its keys and constraints protect important relationships and values, while its sample queries provide useful views of vacancies, tenants, payment status, and property income. The script runs on MySQL 8.0 and produces the result sets shown above.
 "# sql_project" 
 "# sql_project" 
+
